@@ -18,7 +18,7 @@ let d = '135f969c-2fe5-4cda-b5da-3705554f4082',
   h = '/images/amit-shreya',
   p = {
     envelope: `${h}/envelope.webp`,
-    reveal: `${h}/reveal.webp`,
+    reveal: `${h}/reveal-plain.webp`,
     foil: `${h}/foil.webp`,
     floral: `${h}/floral.webp`,
     backwater: `${h}/backwater.webp`,
