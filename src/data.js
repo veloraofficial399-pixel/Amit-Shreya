@@ -10,7 +10,7 @@ export const MAROON = '#7a1f2b'
 
 export const MAPS = {
   nirmal: map('Nirmal Resort, Bareilly'),
-  residence: map('Machine Domana, Thathar Road, Jammu'),
+  residence: map('Satguru Nagar, Machine Domana, Jammu'),
   sheesh: map('Kamla Sheesh Mahal, Nagbani, Jammu'),
 }
 
@@ -34,7 +34,7 @@ export const BRIDE = {
     title: 'Wedding — Shreya & Amit',
     end: '2027-02-16T23:30:00+05:30',
     location: 'Nirmal Resort, Bareilly',
-    details: `The wedding of Shreya Kashyap & Amit Sharma. Tuesday, 16 February 2027, 8:00 PM. Baraat Swagat 8:30 PM. Map: ${MAPS.nirmal}`,
+    details: `The wedding of Shreya & Amit. Tuesday, 16 February 2027, 8:00 PM. Baraat Swagat 8:30 PM. Map: ${MAPS.nirmal}`,
   },
 }
 

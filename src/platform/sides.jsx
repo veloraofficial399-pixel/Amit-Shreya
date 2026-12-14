@@ -103,9 +103,9 @@ function BrideReveal() {
         of their daughter
       </B>
       <Sp h={2.4} />
-      <H text="Shreya Kashyap" size={6.2} delay={3.8} />
+      <H text="Shreya" size={7.2} delay={3.8} />
       <X size={8} delay={4.5} style={{ margin: `${w(0.2)} 0` }}>with</X>
-      <H text="Amit Sharma" size={6.2} delay={4.9} />
+      <H text="Amit" size={7.2} delay={4.9} />
     </J>
   )
 }
@@ -405,8 +405,7 @@ function GroomPages() {
           <B size={2.6} track={0.4} color={x} delay={0.7} style={{ marginTop: w(0.6) }}>
             At our residence
           </B>
-          <H text="Machine Domana, Thathar Road" size={3.9} caps={false} track={0} step={0.02} delay={0.9} style={{ marginTop: w(0.6) }} />
-          <H text="Jammu" size={3.9} caps={false} track={0} delay={1.2} />
+          <H text="Machine Domana, Satguru Nagar" size={3.9} caps={false} track={0} step={0.02} delay={0.9} style={{ marginTop: w(0.6) }} />
           <G w={14} delay={1.4} gap={2.4} />
           {days.map(([day, rows]) => {
             const block = (
