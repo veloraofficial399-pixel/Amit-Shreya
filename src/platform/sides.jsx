@@ -126,11 +126,10 @@ function GroomReveal() {
       </Deva>
       <G w={16} delay={0.8} gap={2} />
       <B size={2.3} track={0.28} color={y} delay={1}>With the heavenly blessings of grandparents</B>
-      <H text="Late Smt. Neejo Devi" size={4.1} delay={1.3} {...small} />
-      <H text="& Late Sh. Birbal Uppal" size={4.1} delay={1.6} {...small} />
-      <Sp h={2.2} />
-      <H text="Smt. Shashi Lata" size={4.6} delay={2} {...small} />
-      <B size={2.3} track={0.22} color={y} delay={2.3}>W/o Late Sh. Ashok Kumar Sharma</B>
+      <H text="Late Smt. Neejo Devi & Late Sh. Birbal Uppal" size={3.7} delay={1.3} {...small} step={0.015} style={{ lineHeight: 1.35, marginTop: w(0.6) }} />
+      <Sp h={2.4} />
+      <B size={2.3} track={0.28} color={y} delay={1.9}>With the blessings of parents</B>
+      <H text="Smt. Shashi Lata & Late Sh. Ashok Kumar Sharma" size={3.7} delay={2.1} {...small} step={0.015} style={{ lineHeight: 1.35, marginTop: w(0.6) }} />
       <Sp h={2} />
       <B size={2.3} track={0.24} color={y} delay={2.6} style={{ lineHeight: 1.85 }}>
         Request the pleasure of your company
