@@ -89,7 +89,7 @@ function BrideReveal() {
         of our grandparents
       </B>
       <H text="Late Sh. Ram Dayal" size={4.3} delay={1.1} {...small} />
-      <H text="& Late Smt. Shrampyari" size={4.3} delay={1.5} {...small} />
+      <H text="& Late Smt. Ram Pyari" size={4.3} delay={1.5} {...small} />
       <Sp h={2.6} />
       <B size={2.4} track={0.3} color={y} delay={2}>and parents</B>
       <H text="Mr. Bhagwan Das Kashyap" size={4.3} delay={2.3} {...small} />
