@@ -4,7 +4,9 @@
 
 const map = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`
 
-export const MONO = '/images/amit-shreya/monogram.webp'
+export const MONO = '/images/amit-shreya/monogram-maroon.webp'
+export const MONO_SEAL = '/images/amit-shreya/monogram-beige.webp'
+export const MAROON = '#7a1f2b'
 
 export const MAPS = {
   nirmal: map('Nirmal Resort, Bareilly'),

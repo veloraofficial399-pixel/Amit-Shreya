@@ -6,12 +6,12 @@ const sides = {
   bride: {
     title: 'Shreya & Amit — Wedding Invitation',
     desc: 'The Kashyap family invites you to the wedding of Shreya & Amit · Mehendi 14 Feb · Haldi 15 Feb · Wedding Tuesday, 16 February 2027, 8 PM · Nirmal Resort, Bareilly',
-    img: 'og-bride.jpg',
+    img: 'og-bride-v2.jpg',
   },
   groom: {
     title: 'Amit & Shreya — Wedding Invitation',
     desc: 'The Sharma family invites you to the wedding of Amit & Shreya · Tuesday, 16 February 2027 · Dinner Friday, 19 February 2027, 7 PM · Kamla Sheesh Mehal, Nagbani',
-    img: 'og-groom.jpg',
+    img: 'og-groom-v2.jpg',
   },
 }
 const page = (s, path) => `<!doctype html>
@@ -22,6 +22,8 @@ const page = (s, path) => `<!doctype html>
     <meta name="theme-color" content="#efe4d6" />
     <title>${esc(s.title)}</title>
     <meta name="description" content="${esc(s.desc)}" />
+    <link rel="preload" as="image" href="/images/amit-shreya/envelope.webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="/images/amit-shreya/reveal-plain.webp" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Velora Invitations" />

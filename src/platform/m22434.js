@@ -4,7 +4,7 @@ import * as __m86297 from './m86297.js'
 import * as __m59255 from './m59255.js'
 import * as __m69872 from './m69872.js'
 import { RSVP_WHATSAPP, SIDE } from '../data.js'
-import { MONO } from '../data.js'
+import { MONO, MONO_SEAL, MAROON } from '../data.js'
 import { RevealCopy, SidePages, ClosingCopy } from './sides.jsx'
 import Credit from '../Credit.jsx'
 ;('use strict')
@@ -210,6 +210,9 @@ let N = (a) => Math.round(100 * a) / 100,
 .aa-face-back{transform:rotateX(180deg);background:linear-gradient(0deg,#e9dac6,#d8c4a8)}
 .aa-lid-copy{position:absolute;left:50%;top:16.6%;transform:translateX(-50%);width:70%;text-align:center;transition:opacity .3s ease}
 .aa-break .aa-lid-copy{opacity:0}
+.aa-cover:not(.aa-open) .aa-card{visibility:hidden}
+.aa-cover .aa-art{transition:opacity .45s ease}
+.aa-cover.aa-wait .aa-art{opacity:0}
 .aa-pocket-copy{position:absolute;left:50%;top:54.4%;transform:translateX(-50%);width:62%;z-index:4;text-align:center;pointer-events:none}
 .aa-tap{transition:opacity .3s ease}
 .aa-break .aa-tap{opacity:0}
@@ -225,7 +228,7 @@ let N = (a) => Math.round(100 * a) / 100,
 .aa-half svg{display:block;width:100%;height:100%}
 .aa-break .aa-half-l{transform:translate(-38%,80%) rotate(-30deg);opacity:0}
 .aa-break .aa-half-r{transform:translate(40%,92%) rotate(26deg);opacity:0}
-.aa-seal-ring{position:absolute;inset:-12%;border-radius:50%;border:1px solid rgba(160,124,69,.6);animation:aa-ring 2.6s ease-out 2s infinite;opacity:0}
+.aa-seal-ring{position:absolute;inset:-12%;border-radius:50%;border:1px solid rgba(122,31,43,.55);animation:aa-ring 2.6s ease-out 2s infinite;opacity:0}
 .aa-break .aa-seal-ring{display:none}
 .aa-dust i{position:absolute;left:50%;top:50%;border-radius:50%;background:radial-gradient(circle,#fff4d2,#d4b06a);opacity:0}
 .aa-break .aa-dust i{animation:aa-dust 1.2s cubic-bezier(.2,.7,.3,1) var(--dl) forwards}
@@ -739,10 +742,10 @@ function at() {
             cy: '30%',
             r: '78%',
             children: [
-              (0, n.jsx)('stop', { offset: '0', stopColor: '#f7e6b8' }),
-              (0, n.jsx)('stop', { offset: '.34', stopColor: '#dbbb7a' }),
-              (0, n.jsx)('stop', { offset: '.7', stopColor: '#b48a4a' }),
-              (0, n.jsx)('stop', { offset: '1', stopColor: '#8a6430' }),
+              (0, n.jsx)('stop', { offset: '0', stopColor: '#b4485a' }),
+              (0, n.jsx)('stop', { offset: '.34', stopColor: '#8c2536' }),
+              (0, n.jsx)('stop', { offset: '.7', stopColor: '#6b1525' }),
+              (0, n.jsx)('stop', { offset: '1', stopColor: '#4a0b17' }),
             ],
           }),
           (0, n.jsxs)('radialGradient', {
@@ -751,8 +754,8 @@ function at() {
             cy: '40%',
             r: '62%',
             children: [
-              (0, n.jsx)('stop', { offset: '0', stopColor: '#e8cf98' }),
-              (0, n.jsx)('stop', { offset: '1', stopColor: '#b58d4f' }),
+              (0, n.jsx)('stop', { offset: '0', stopColor: '#93293b' }),
+              (0, n.jsx)('stop', { offset: '1', stopColor: '#5e1120' }),
             ],
           }),
         ],
@@ -764,8 +767,8 @@ function at() {
         cy: '50.8',
         r: '31',
         fill: 'none',
-        stroke: '#fff3d4',
-        strokeOpacity: '.55',
+        stroke: '#f3d6da',
+        strokeOpacity: '.4',
         strokeWidth: '.9',
       }),
       (0, n.jsx)('circle', {
@@ -773,48 +776,38 @@ function at() {
         cy: '50',
         r: '31',
         fill: 'none',
-        stroke: '#7d5a26',
-        strokeOpacity: '.55',
+        stroke: '#3a0710',
+        strokeOpacity: '.6',
         strokeWidth: '1.1',
       }),
-      [
-        ['#fbecc9', 0.6, 0.8],
-        ['#6f4f1e', 0, 0],
-      ].map(([a, e, t], i) =>
-        (0, n.jsxs)(
-          'g',
-          {
-            transform: `translate(${e} ${t})`,
-            fill: 'none',
-            stroke: a,
-            strokeOpacity: i ? 0.8 : 0.7,
-            strokeWidth: '1.3',
-            strokeLinecap: 'round',
-            children: [
-              (0, n.jsx)('path', { d: 'M50 73C48.8 62 51.2 47 50 31' }),
-              (0, n.jsx)('path', {
-                d: 'M49.6 63c-4-1-6.8-3.8-7.6-7.4 3.6.2 6.6 2.8 7.6 7.4ZM50.4 56.6c4-1 6.8-3.8 7.6-7.4-3.6.2-6.6 2.8-7.6 7.4ZM49.6 49.4c-3.6-1-6-3.6-6.8-6.8 3.2.2 6 2.6 6.8 6.8ZM50.4 42.8c3.4-1 5.6-3.4 6.2-6.2-3 .2-5.4 2.4-6.2 6.2Z',
-                fill: a,
-                fillOpacity: i ? 0.55 : 0.45,
-              }),
-              (0, n.jsx)('circle', { cx: '50', cy: '28.6', r: '2.3', fill: a, fillOpacity: i ? 0.6 : 0.5 }),
-              (0, n.jsx)('circle', { cx: '45.4', cy: '32.6', r: '1.4', fill: a, fillOpacity: i ? 0.6 : 0.5 }),
-              (0, n.jsx)('circle', { cx: '54.6', cy: '34.4', r: '1.4', fill: a, fillOpacity: i ? 0.6 : 0.5 }),
-            ],
-          },
-          i,
-        ),
-      ),
+      (0, n.jsx)('image', { href: MONO_SEAL, x: '24.5', y: '33.4', width: '52', height: '36.4', opacity: '.45', style: { filter: 'brightness(0)' } }),
+      (0, n.jsx)('image', { href: MONO_SEAL, x: '24', y: '32.6', width: '52', height: '36.4' }),
     ],
   })
 }
 function ai({ onBegin: a, onDone: e }) {
+  let [ok, setOk] = (0, s.useState)(!1)
+  ;(0, s.useEffect)(() => {
+    let live = !0,
+      imgs = [p.envelope, p.reveal].map((u) => {
+        let im = new Image()
+        im.src = u
+        return (im.decode ? im.decode() : Promise.resolve()).catch(() => {})
+      }),
+      done = () => live && setOk(!0),
+      to = window.setTimeout(done, 6000)
+    Promise.all(imgs).then(done)
+    return () => {
+      live = !1
+      clearTimeout(to)
+    }
+  }, [])
   let [t, i] = (0, s.useState)(0),
     r = (0, s.useRef)(!1),
     o = (0, s.useRef)([])
   ;(0, s.useEffect)(() => () => o.current.forEach((a) => clearTimeout(a)), [])
   let l = (0, s.useCallback)(() => {
-      if (r.current) return
+      if (r.current || !ok) return
       ;((r.current = !0), a())
       try {
         navigator.vibrate?.(16)
@@ -824,8 +817,8 @@ function ai({ onBegin: a, onDone: e }) {
         o.current.push(window.setTimeout(e, a))
       }
       ;(t(380, () => i(2)), t(1150, () => i(3)), t(2550, () => i(4)), t(3600, e))
-    }, [a, e]),
-    c = ['aa-cover', t >= 1 && 'aa-break', t >= 2 && 'aa-open', t >= 3 && 'aa-rise', t >= 4 && 'aa-zoom']
+    }, [a, e, ok]),
+    c = ['aa-cover', !ok && 'aa-wait', t >= 1 && 'aa-break', t >= 2 && 'aa-open', t >= 3 && 'aa-rise', t >= 4 && 'aa-zoom']
       .filter(Boolean)
       .join(' '),
     d = (a, e, t) => ({
@@ -871,12 +864,10 @@ function ai({ onBegin: a, onDone: e }) {
             (0, n.jsxs)('div', {
               className: 'aa-pocket-copy',
               children: [
-                (0, n.jsx)('img', {
+                (0, n.jsx)('p', {
                   className: 'aa-cin',
-                  src: MONO,
-                  alt: 'A S',
-                  draggable: !1,
-                  style: { ...$(1.1), width: w(30), height: 'auto', display: 'block', margin: `0 auto ${w(0.6)}`, filter: 'drop-shadow(0 1px 1px rgba(90,64,40,.25))' },
+                  style: { ...$(1.1), fontFamily: k, fontSize: w(10.5), color: MAROON, margin: 0, lineHeight: 1.25, whiteSpace: 'nowrap' },
+                  children: SIDE.pair,
                 }),
                 (0, n.jsx)('div', {
                   className: 'aa-cin',
@@ -885,7 +876,7 @@ function ai({ onBegin: a, onDone: e }) {
                 }),
                 (0, n.jsx)('p', {
                   className: 'aa-cin',
-                  style: { ...$(1.55), ...d(2.9, 0.34, y) },
+                  style: { ...$(1.55), ...d(2.9, 0.34, MAROON) },
                   children: SIDE.dateLong,
                 }),
                 (0, n.jsx)('div', {
@@ -897,7 +888,7 @@ function ai({ onBegin: a, onDone: e }) {
                     children: [
                       (0, n.jsx)('p', {
                         className: 'aa-pulse',
-                        style: d(2.6, 0.46, x),
+                        style: d(2.6, 0.46, MAROON),
                         children: 'Tap to open',
                       }),
                       (0, n.jsx)('div', {
