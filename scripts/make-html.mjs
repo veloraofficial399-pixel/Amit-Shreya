@@ -6,12 +6,12 @@ const sides = {
   bride: {
     title: 'Shreya & Amit — Wedding Invitation',
     desc: 'The Kashyap family invites you to the wedding of Shreya & Amit · Mehendi 14 Feb · Haldi 15 Feb · Wedding Tuesday, 16 February 2027, 8 PM · Nirmal Resort, Bareilly',
-    img: 'og-bride-v3.jpg',
+    img: 'og-bride-v4.jpg',
   },
   groom: {
     title: 'Amit & Shreya — Wedding Invitation',
     desc: 'The Sharma family invites you to the wedding of Amit & Shreya · Tuesday, 16 February 2027 · Dinner Friday, 19 February 2027, 7 PM · Kamla Sheesh Mehal, Nagbani',
-    img: 'og-groom-v3.jpg',
+    img: 'og-groom-v4.jpg',
   },
 }
 const page = (s, path) => `<!doctype html>
@@ -43,7 +43,7 @@ const page = (s, path) => `<!doctype html>
     <meta name="robots" content="noindex, nofollow" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Pinyon+Script&family=Petit+Formal+Script&family=Noto+Serif+Devanagari:wght@400;500&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Pinyon+Script&family=Allura&family=Noto+Serif+Devanagari:wght@400;500&display=swap" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" />
   </head>
   <body>
