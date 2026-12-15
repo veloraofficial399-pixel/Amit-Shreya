@@ -83,17 +83,11 @@ function BrideReveal() {
     <J top={11} bottom={6} w={88}>
       <B size={2.7} track={0.3} color={x} delay={0.2}>॥ Om Ganeshay Namah ॥</B>
       <G w={16} delay={0.5} gap={2.4} />
-      <B size={2.4} track={0.3} color={y} delay={0.8} style={{ lineHeight: 1.8 }}>
-        With the heavenly blessings
-        <br />
-        of our grandparents
-      </B>
-      <H text="Late Sh. Ram Dayal" size={4.3} delay={1.1} {...small} />
-      <H text="& Late Smt. Ram Pyari" size={4.3} delay={1.5} {...small} />
-      <Sp h={2.6} />
-      <B size={2.4} track={0.3} color={y} delay={2}>and parents</B>
-      <H text="Mr. Bhagwan Das Kashyap" size={4.3} delay={2.3} {...small} />
-      <H text="& Mrs. Rajnee Kashyap" size={4.3} delay={2.7} {...small} />
+      <B size={2.3} track={0.28} color={y} delay={0.8}>With the heavenly blessings of grandparents</B>
+      <H text="Late Sh. Ram Dayal & Late Smt. Ram Pyari" size={4} delay={1.1} {...small} step={0.015} style={{ lineHeight: 1.35, marginTop: w(0.6) }} />
+      <Sp h={2.4} />
+      <B size={2.3} track={0.28} color={y} delay={1.8}>With the blessings of parents</B>
+      <H text="Mr. Bhagwan Das Kashyap & Mrs. Rajnee Kashyap" size={3.7} delay={2.1} {...small} step={0.015} style={{ lineHeight: 1.35, marginTop: w(0.6) }} />
       <Sp h={2.8} />
       <B size={2.4} track={0.26} color={y} delay={3.2} style={{ lineHeight: 1.85 }}>
         Request the pleasure of your company
