@@ -866,7 +866,7 @@ function ai({ onBegin: a, onDone: e }) {
               children: [
                 (0, n.jsx)('p', {
                   className: 'aa-cin',
-                  style: { ...$(1.1), fontFamily: k, fontSize: w(10.5), color: MAROON, margin: 0, lineHeight: 1.25, whiteSpace: 'nowrap' },
+                  style: { ...$(1.1), fontFamily: "'Petit Formal Script', 'Cormorant Garamond', cursive", fontSize: w(7.9), color: MAROON, margin: 0, lineHeight: 1.25, whiteSpace: 'nowrap' },
                   children: SIDE.pair,
                 }),
                 (0, n.jsx)('div', {
